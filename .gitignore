@@ -1,0 +1,15 @@
+# Ignore data folder
+data/
+
+# Common Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+.env
+.venv/
+.ipynb_checkpoints/
+.DS_Store
